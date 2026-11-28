@@ -8,7 +8,7 @@ import androidx.compose.ui.unit.sp
 
 val AppTypography = Typography(
     headlineLarge = TextStyle(
-        fontFamily = FontFamily.Serif,  // Меняем на засечный шрифт
+        fontFamily = FontFamily.Serif, 
         fontWeight = FontWeight.Bold,
         fontSize = 32.sp,
         lineHeight = 40.sp
