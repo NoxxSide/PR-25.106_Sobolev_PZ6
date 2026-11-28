@@ -43,7 +43,6 @@ class MainActivity : ComponentActivity() {
 fun HomeScreen() {
     Column(modifier = Modifier.padding(16.dp)) {
 
-        // === СЧЁТЧИК КЛИКОВ (Уроки 6, 8, 10) ===
         var count by remember { mutableStateOf(0) }
 
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -64,7 +63,6 @@ fun HomeScreen() {
             )
         }
 
-        // === CHECKBOX (Урок 7) ===
         var checked by remember { mutableStateOf(false) }
         Row(verticalAlignment = Alignment.CenterVertically) {
             Checkbox(checked = checked, onCheckedChange = { checked = it })
@@ -74,7 +72,6 @@ fun HomeScreen() {
 
         Spacer(Modifier.height(24.dp))
 
-        // === TEXTFIELD (Урок 7) ===
         var text by remember { mutableStateOf("") }
         OutlinedTextField(
             value = text,
@@ -85,7 +82,6 @@ fun HomeScreen() {
 
         Spacer(Modifier.height(24.dp))
 
-        // === REMEMBER С KEY (Урок 9) ===
         var uppercase by remember { mutableStateOf(false) }
         val formatter = remember(uppercase) {
             if (uppercase) { value: Int -> "$value (UPPER)" }
