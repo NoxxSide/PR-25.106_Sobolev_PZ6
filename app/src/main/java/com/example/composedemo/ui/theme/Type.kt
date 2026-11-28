@@ -6,13 +6,6 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
-// Можно использовать стандартный Default или подключить свой шрифт
-// Пример с кастомным шрифтом (если добавите .ttf в res/font/):
-// val Poppins = FontFamily(
-//     Font(R.font.poppins_regular, FontWeight.Normal),
-//     Font(R.font.poppins_bold, FontWeight.Bold)
-// )
-
 val AppTypography = Typography(
     headlineLarge = TextStyle(
         fontFamily = FontFamily.Serif,  // Меняем на засечный шрифт
